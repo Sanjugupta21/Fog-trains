@@ -1,0 +1,98 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #f4f6f8;
+  color: #1a202c;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.container {
+  max-width: 520px;
+  margin: 2.5rem auto;
+  padding: 2rem;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  margin-top: 0;
+  margin-bottom: 0.25rem;
+}
+
+.subtitle {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  color: #4a5568;
+  font-size: 0.95rem;
+}
+
+.trip-form {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.trip-form label {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #2d3748;
+  gap: 0.3rem;
+}
+
+.trip-form input {
+  padding: 0.65rem 0.75rem;
+  border: 1px solid #cbd5e0;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+.trip-form button {
+  margin-top: 0.5rem;
+  padding: 0.75rem;
+  background: #2b6cb0;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.trip-form button:hover {
+  background: #2c5282;
+}
+
+.trip-form button:disabled {
+  background: #a0aec0;
+  cursor: not-allowed;
+}
+
+.result-card {
+  margin-top: 1.5rem;
+  padding: 1.25rem;
+  background: #ebf8ff;
+  border: 1px solid #bee3f8;
+  border-radius: 8px;
+}
+
+.result-card h2 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  color: #2b6cb0;
+}
+
+.result-card ul {
+  margin: 0.5rem 0 0;
+  padding-left: 1.25rem;
+}
+
+.error {
+  margin-top: 1rem;
+  color: #c53030;
+  font-size: 0.9rem;
+}
