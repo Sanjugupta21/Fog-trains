@@ -1,6 +1,6 @@
 # Fog Mode
 
-A serverless train-connection monitor built for **WeMakeDevs x AWS Winter Hacks** that predicts whether a passenger will make a connecting train during winter fog delays using historical corridor transit times.
+A train-connection monitor built for **WeMakeDevs x AWS Winter Hacks** that predicts whether a passenger will make a connecting train during winter fog delays using historical corridor transit times.
 
 ## AWS Architecture
 - **AWS Amplify**: Hosts the React + Vite frontend (`frontend/`).
