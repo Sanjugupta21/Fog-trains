@@ -66,11 +66,25 @@ export default function App() {
   const options = result?.next_train_options || [];
 
   return (
-    <div className="container">
-      <h1>Fog Mode</h1>
-      <p className="subtitle">
-        Check your train transfer probability using historical corridor times.
-      </p>
+    <div className="page">
+      <video
+        className="bg-video"
+        autoPlay
+        loop
+        muted
+        playsInline
+        preload="auto"
+        aria-hidden="true"
+      >
+        <source src="/train-site-background.mp4" type="video/mp4" />
+      </video>
+      <div className="bg-overlay" />
+
+      <div className="container">
+        <h1>Fog Mode</h1>
+        <p className="subtitle">
+          Check your train transfer probability using historical corridor times.
+        </p>
 
       <form onSubmit={onSubmit} className="trip-form">
         <label>
