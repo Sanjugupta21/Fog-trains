@@ -10,14 +10,14 @@ const toMins = (hhmm) => {
 
 export default function App() {
   const [form, setForm] = useState({
-    train_a: "12301",
-    train_b: "12459",
-    last_station: "CNB",
-    interchange: "NDLS",
-    destination: "ASR",
-    current_time: "10:00",
-    train_b_dep: "16:15",
-    platform_buffer: "15",
+    train_a: "",
+    train_b: "",
+    last_station: "",
+    interchange: "",
+    destination: "",
+    current_time: "",
+    train_b_dep: "",
+    platform_buffer: "",
   });
   const [result, setResult] = useState(null);
   const [loading, setLoading] = useState(false);
